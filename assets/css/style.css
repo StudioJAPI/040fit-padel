@@ -305,7 +305,7 @@ a { color: var(--blue); }
 .crosses { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .crosses li { position: relative; padding-left: 32px; font-size: 16px; }
 .crosses li::before { content: ""; position: absolute; left: 0; top: 4px; width: 20px; height: 20px; border-radius: 50%; background: var(--orange); }
-.crosses li::after { content: "\00d7"; position: absolute; left: 5px; top: 0; color: #fff; font-weight: 700; font-size: 18px; line-height: 26px; }
+.crosses li::after { content: ""; position: absolute; left: 0; top: 4px; width: 20px; height: 20px; background: linear-gradient(45deg, transparent 44%, #fff 44%, #fff 56%, transparent 56%) center / 10px 10px no-repeat, linear-gradient(-45deg, transparent 44%, #fff 44%, #fff 56%, transparent 56%) center / 10px 10px no-repeat; }
 .region-intro { font-size: 15px; margin-bottom: 18px; }
 .rivals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .rival { background: #fff; border-radius: 16px; padding: 20px; font-size: 14px; }
