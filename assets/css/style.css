@@ -391,6 +391,39 @@ a { color: var(--blue); }
   .week { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* Concept 2 */
+.voice { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; margin-bottom: 56px; }
+.voice-intro { background: var(--orange); color: #fff; border-radius: var(--radius); padding: 30px; }
+.voice-intro .tag-orange { color: #fff; opacity: .85; }
+.voice-intro h3 { color: #fff; font-family: "Roboto", sans-serif; font-weight: 900; font-size: 34px; margin: 10px 0 12px; }
+.voice-intro p { margin: 0; color: #fff; }
+.voice-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.voice-lines li { background: #222; border-radius: 18px 18px 18px 4px; padding: 14px 18px; color: #fff; font-weight: 500; font-size: 16px; position: relative; padding-left: 58px; }
+.voice-lines li::before { content: ""; position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; border-radius: 50%; background: var(--blue) url("../img/logo-040fit-padel.png") center / 80% no-repeat; background-color: #fff; }
+.series { margin-top: 64px; }
+.series h3, .year h3 { color: #fff; font-size: 24px; margin-bottom: 10px; }
+.series-intro { color: #cfcfcf; max-width: 760px; margin-bottom: 24px; }
+.series-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.serie { border: 1px solid #3a3a3a; border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; gap: 8px; }
+.serie-top { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+.freq { color: var(--orange); }
+.len { color: #9a9a9a; }
+.serie h4 { color: #fff; font-family: "Roboto", sans-serif; font-weight: 900; font-size: 26px; text-transform: uppercase; margin: 4px 0 4px; }
+.serie p { font-size: 15px; margin: 0; }
+.serie-why { margin-top: auto !important; padding-top: 10px; border-top: 1px solid #3a3a3a; color: #fff; font-weight: 500; }
+.serie-feature { background: var(--blue); border-color: var(--blue); }
+.serie-feature p { color: #e6ecfa; }
+.serie-feature .serie-why { border-color: rgba(255,255,255,.3); color: #fff; }
+.year { margin-top: 56px; }
+.year-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.season { border-radius: 18px; padding: 22px; color: #fff; }
+.season span { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; opacity: .85; }
+.season h4 { margin: 6px 0 6px; font-size: 19px; color: #fff; }
+.season p { margin: 0; font-size: 14px; }
+.s-winter { background: #1f3f9e; } .s-spring { background: var(--green); } .s-summer { background: var(--orange); } .s-autumn { background: #6b3fa0; }
+@media (max-width: 1000px) { .voice { grid-template-columns: 1fr; } .series-grid, .year-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .series-grid, .year-grid { grid-template-columns: 1fr; } }
+
 /* Responsive */
 @media (max-width: 1000px) {
   .hero-grid, .split, .calc, .prize { grid-template-columns: 1fr; }
