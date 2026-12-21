@@ -1,0 +1,6 @@
+Zet hier twee foto's neer (liggend, minstens 1600 px breed):
+
+hal-banen.jpg   de banen in de hal
+spelers.jpg     spelers in actie
+
+Zolang ze er niet staan, toont de site een blauwe padelbaan-afbeelding op die plek.
