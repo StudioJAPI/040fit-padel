@@ -67,6 +67,8 @@ a { color: var(--blue); }
 
 .header { background: #fff; position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 14px rgba(0,0,0,.08); }
 .header-inner { display: flex; align-items: center; gap: 28px; min-height: 78px; }
+.logo { display: block; }
+.logo img { height: 56px; width: auto; }
 .wordmark { text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
 .wm-main { font-family: "Roboto", sans-serif; font-weight: 900; font-size: 34px; color: var(--blue); letter-spacing: -0.02em; }
 .wm-main span { color: var(--blue); -webkit-text-stroke: 0; font-style: italic; }
