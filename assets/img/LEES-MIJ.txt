@@ -1,6 +1,15 @@
-Zet hier twee foto's neer (liggend, minstens 1600 px breed):
-
+Foto's voor de site (liggend, minstens 1600 px breed):
 hal-banen.jpg   de banen in de hal
 spelers.jpg     spelers in actie
 
-Zolang ze er niet staan, toont de site een blauwe padelbaan-afbeelding op die plek.
+Ideebeelden (staand 9:16 of 4:5), volgorde van het Canva-ontwerp:
+1 idee-eerste-licht.jpg
+2 idee-laatste-licht.jpg
+3 idee-padel-rookies.jpg
+4 idee-clip-plek.jpg
+5 idee-baan-van-de-buurt.jpg
+6 idee-dorpenderby.jpg
+7 idee-boek-en-win.jpg
+8 idee-gouden-bal.jpg
+
+Zolang een beeld ontbreekt, toont de site een blauw vlak met afspeelknop.
